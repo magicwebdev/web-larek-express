@@ -1,16 +1,16 @@
 {
   "name": "weblarek_backend",
   "version": "1.0.0",
-  "description": "< Добавьте описание проекта в свободной форме >",
+  "description": "Проектная работа «Web-ларёк. Тёмная сторона»",
   "main": "dist/app.js",
   "scripts": {
     "lint": "eslint \"src/**/*.ts\"",
     "build": "tsc",
-    "dev": "ts-node-dev src/app.ts ",
+    "dev": "ts-node-dev --respawn --transpile-only src/app.ts",
     "start": "ts-node src/app.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "author": "< Укажите здесь автора работы >",
+  "author": "Александра Храпкова",
   "license": "ISC",
   "devDependencies": {
     "@eslint/js": "10.0.1",
@@ -30,7 +30,9 @@
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "express": "^4.19.2",
+    "express-winston": "^4.2.0",
     "mongoose": "^8.3.2",
-    "validator": "^13.11.0"
+    "validator": "^13.11.0",
+    "winston": "^3.19.0"
   }
 }

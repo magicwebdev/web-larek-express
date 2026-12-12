@@ -2,7 +2,6 @@ import express from "express";
 import cors from "cors";
 import mongoose from "mongoose";
 import path from "path";
-import { errors } from "celebrate";
 import { DB_ADDRESS, PORT } from "./config";
 import router from "./routes";
 import { errorLogger, requestLogger } from "./middlewares/logger";
@@ -19,8 +18,6 @@ app.use(requestLogger);
 app.use(router);
 
 app.use(errorLogger);
-
-app.use(errors());
 app.use(errorHandler);
 
 const bootstrap = async () => {
